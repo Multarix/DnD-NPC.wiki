@@ -1,7 +1,7 @@
 - [Home](./home.md)
-- [Usage](./usage/md)
+- [Changelog](./changelog)
+- [Usage](./usage)
 ---
-- [raceTypes](./raceTypes.md)
-- [roleTypes](./roleTypes.md)
-- [NPC](./npc.md)
-- [Monsters](./monsters.md)
+- [NPC](./npc)
+- [raceTypes](./raceTypes)
+- [roleTypes](./roleTypes)
