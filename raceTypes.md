@@ -1,4 +1,5 @@
 # **raceType & subRace**
+For all your race generation needs, this is a list of all the races & sub-races that can be used.
 - Aarakocra
 - Aasimar
 	- Fallen

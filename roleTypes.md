@@ -1,4 +1,5 @@
 # **roleType**
+For all your role generation needs, this is a list of all roles that can be used.
 - Barbarian
 - Bard
 - Cleric
