@@ -28,7 +28,7 @@ Some new `raceType`'s and `subRace`'s have been added.
 - Triton
 - Yuan-Ti
 
-For a full list of available races, [click here](./races.md).
+For a full list of available races, [click here](./raceTypes).
 
 
 #### NPC#character#age
