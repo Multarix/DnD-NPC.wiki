@@ -51,6 +51,7 @@ Based on the role to give somewhat logical backgrounds.</br>
 Added NPC level.</br>
 This will always be level 1.</br>
 **typeof:** Number
+
 ```md
 + npc.character.level
 ```
