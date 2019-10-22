@@ -1,4 +1,4 @@
-- [Home](./home.md)
+- [Home](./home)
 - [Changelog](./changelog)
 - [Usage](./usage)
 ---
