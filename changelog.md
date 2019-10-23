@@ -52,7 +52,7 @@ Added NPC level.</br>
 This will always be level 1.</br>
 **typeof:** Number
 
-```md
+```diff
 + npc.character.level
 ```
 
