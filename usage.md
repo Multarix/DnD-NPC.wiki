@@ -51,8 +51,8 @@ The structure of the object should be as follows:
 		"size": String, // The size of the race Small, Medium etc.
 		"speed": Number // The base movement speed of the race
 	},
-	"class": {
-		"name": String, // The name of the class
+	"role": {
+		"name": String, // The name of the role
 		"link": String, // link to the class on D&D Beyond
 		"stats": {
 			"strength": Number, // The total strength of the NPC including the race bonus
@@ -92,3 +92,4 @@ The structure of the object should be as follows:
 		]
 	}
 };
+```
