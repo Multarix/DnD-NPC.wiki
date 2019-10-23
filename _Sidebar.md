@@ -2,6 +2,5 @@
 - [Changelog](./changelog)
 - [Usage](./usage)
 ---
-- [NPC](./npc)
 - [raceTypes](./raceTypes)
 - [roleTypes](./roleTypes)
